@@ -6,6 +6,8 @@ def main():
 
     print("准备上传GitHub")
 
+    print("我已经学会Git的基本操作")
+
 
 if __name__ == "__main__":
 
